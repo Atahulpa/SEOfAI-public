@@ -1,0 +1,574 @@
+{
+  "nav": {
+    "analyze": "Analyser",
+    "history": "Historique",
+    "settings": "Réglages",
+    "status": "Bêta · v0.1"
+  },
+  "footer": "SEOfAI — version de test locale",
+  "home": {
+    "metaTitle": "Soyez la source que les IA citent",
+    "badge": "Generative Engine Optimization",
+    "title1": "Soyez la source que",
+    "title2": "ChatGPT cite.",
+    "subtitle": "SEOfAI révèle ce que les IA recherchent vraiment avant de répondre, mesure si elles vous trouvent, et vous dit exactement quoi corriger.",
+    "reassure": "Analyse en lecture seule — rien n'est installé ni modifié sur votre site.",
+    "stream": {
+      "title": "signal · ce que les IA recherchent",
+      "caption": "Exemple illustratif"
+    },
+    "facts": {
+      "checksValue": "31",
+      "checks": "points de contrôle GEO",
+      "aisValue": "AGPL",
+      "ais": "open source, avec vos propres clés",
+      "timeValue": "< 2 min",
+      "time": "pour un rapport complet"
+    },
+    "diff": {
+      "eyebrow": "La différence",
+      "title": "Tout ce que font les outils classiques. Plus ce qu'ils ne voient pas.",
+      "lead": "Les bases du SEO et du suivi IA sont incluses. SEOfAI va plus loin : il regarde ce que les IA recherchent avant de répondre.",
+      "feature": "Fonction",
+      "colSeo": "Audits SEO classiques",
+      "colTrackers": "Outils de suivi IA",
+      "colOurs": "SEOfAI",
+      "basics": "Les bases",
+      "beyond": "En plus avec SEOfAI",
+      "yes": "Oui",
+      "partial": "Partiel",
+      "no": "Non",
+      "note": "Comparaison par catégories d'outils. Les fonctions varient selon les éditeurs.",
+      "rows": [
+        {
+          "key": "tech",
+          "label": "Audit technique du site (balises, sitemap, vitesse, schema.org)",
+          "seo": "yes",
+          "trackers": "no",
+          "ours": "yes"
+        },
+        {
+          "key": "bots",
+          "label": "Accès des robots d'IA (robots.txt, llms.txt, contenu lisible sans JavaScript)",
+          "seo": "partial",
+          "trackers": "no",
+          "ours": "yes"
+        },
+        {
+          "key": "cited",
+          "label": "Votre site est-il cité ou nommé par les IA ?",
+          "seo": "no",
+          "trackers": "yes",
+          "ours": "yes"
+        },
+        {
+          "key": "competitors",
+          "label": "Les concurrents cités à votre place",
+          "seo": "no",
+          "trackers": "yes",
+          "ours": "yes"
+        },
+        {
+          "key": "region",
+          "label": "Questions posées pour votre région précise",
+          "seo": "no",
+          "trackers": "partial",
+          "ours": "yes"
+        },
+        {
+          "key": "searches",
+          "label": "Les recherches réellement faites par les IA",
+          "seo": "no",
+          "trackers": "partial",
+          "ours": "yes"
+        },
+        {
+          "key": "gaps",
+          "label": "Les recherches que votre site ne couvre pas encore",
+          "seo": "no",
+          "trackers": "no",
+          "ours": "yes"
+        },
+        {
+          "key": "fixes",
+          "label": "Corrections concrètes, prêtes à coller sur votre site",
+          "seo": "partial",
+          "trackers": "partial",
+          "ours": "yes"
+        }
+      ]
+    },
+    "how": {
+      "eyebrow": "Comment ça marche",
+      "title": "De l'URL au plan d'action, en trois étapes.",
+      "steps": [
+        {
+          "title": "Entrez votre site",
+          "text": "SEOfAI lit vos pages comme un robot d'IA : sans JavaScript, avec les mêmes règles d'accès."
+        },
+        {
+          "title": "On interroge les IA",
+          "text": "Des questions réalistes de vos clients, dans votre région, sont posées à Gemini avec la recherche Google. SEOfAI vérifie si vous êtes cité, qui l'est à votre place, et ce que l'IA recherche réellement sur internet pour répondre."
+        },
+        {
+          "title": "Vous recevez le plan",
+          "text": "Score, priorités, et corrections concrètes : contenus, FAQ, données structurées, robots.txt, llms.txt."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Vos clients demandent déjà aux IA. Êtes-vous dans la réponse ?",
+      "text": "Une URL suffit pour le savoir.",
+      "button": "Analyser mon site"
+    },
+    "why": {
+      "eyebrow": "Pourquoi maintenant",
+      "title": "Les IA citent moins de sites. La place se paie en précision.",
+      "stats": [
+        {
+          "value": "−20 %",
+          "text": "de domaines cités par réponse dans ChatGPT après le passage à GPT-5.3 Instant (mars 2026) : environ 15 au lieu de 19.",
+          "source": "Étude Resoneo, 27 000 réponses (via Dataconomy)",
+          "url": "https://fr.dataconomy.com/2026/04/06/les-sources-web-citees-par-chatgpt-ont-chute-denviron-20-apres-la-transition-du-modele/"
+        },
+        {
+          "value": "76,8 %",
+          "text": "des 2 000 plus grands sites ne nomment aucun robot d'IA dans leur robots.txt. La plupart n'ont encore rien adapté.",
+          "source": "Axpecto, 2026",
+          "url": "https://www.axpecto.com/blog/ai-crawler-access-study-2026"
+        }
+      ],
+      "punch": "Vous pouvez aussi revenir en arrière et rejoindre ceux que les avancées technologiques laissent sur le bord de la route.",
+      "punchCta": "Ou continuer"
+    },
+    "aisTitle": "Les IA analysées"
+  },
+  "form": {
+    "modes": {
+      "url": "URL du site",
+      "brand": "Nom + description",
+      "text": "Texte ou code"
+    },
+    "pro": "Pro",
+    "url": "Adresse de votre site",
+    "urlPlaceholder": "votre-site.fr",
+    "brandName": "Nom de la marque ou de l'entreprise",
+    "description": "Description de l'activité",
+    "descriptionPlaceholder": "Ex. : formation photo en ligne pour débutants, cours vidéo et coaching…",
+    "text": "Collez votre texte ou le code HTML d'une page",
+    "textPlaceholder": "Le contenu d'une page, un article, ou le code HTML…",
+    "optional": "Options facultatives (améliorent le résultat)",
+    "optionalDescription": "Description de l'activité",
+    "targetQueries": "Requêtes visées",
+    "targetQueriesHint": "Une par ligne : ce que vos clients pourraient demander à une IA",
+    "competitors": "Concurrents",
+    "competitorsHint": "Un par ligne (nom ou site)",
+    "location": "Ville ou zone (commerce local)",
+    "locationPlaceholder": "Ex. : Lyon, Paris 11e, Belgique…",
+    "submit": "Analyser",
+    "errors": {
+      "url_required": "Entrez l'adresse de votre site.",
+      "url_invalid": "Cette adresse n'est pas valide ou n'est pas accessible publiquement.",
+      "brand_required": "Entrez le nom et la description de l'activité.",
+      "text_required": "Collez au moins quelques phrases (50 caractères minimum).",
+      "generic": "Impossible de lancer l'analyse."
+    }
+  },
+  "steps": {
+    "read_site": "Lecture du site",
+    "technical_audit": "Audit technique GEO",
+    "profile": "Compréhension de l'activité (IA)",
+    "advice": "Rédaction des conseils (IA)",
+    "score": "Calcul du score",
+    "questions": "Préparation des questions pour les IA"
+  },
+  "stepState": {
+    "pending": "En attente",
+    "running": "En cours…",
+    "done": "Terminé",
+    "skipped": "Non applicable",
+    "error": "Échec"
+  },
+  "report": {
+    "running": "Analyse en cours…",
+    "runningHint": "Avec un modèle local, comptez 1 à 3 minutes.",
+    "failed": "L'analyse a échoué",
+    "interrupted": "L'analyse a été interrompue (le serveur a redémarré).",
+    "retry": "Relancer",
+    "score": "Score de préparation IA",
+    "scoreHint": "Mesure à quel point votre site est prêt à être lu et cité par les IA. La visibilité réelle dans ChatGPT et Gemini arrive dans une prochaine version.",
+    "scoreNone": "Pas de score technique dans ce mode (aucun site à lire).",
+    "scoreLevels": {
+      "low": "À travailler",
+      "mid": "Correct",
+      "high": "Très bon"
+    },
+    "profile": "Ce que l'IA a compris de votre activité",
+    "profileFields": {
+      "activity": "Activité",
+      "offers": "Offres",
+      "audience": "Clients",
+      "location": "Zone",
+      "variants": "Variantes du nom",
+      "competitors": "Concurrents probables"
+    },
+    "advice": "Conseils pour être cité par les IA",
+    "adviceWhy": "Pourquoi",
+    "adviceHow": "Comment",
+    "priority": {
+      "high": "Priorité haute",
+      "medium": "Priorité moyenne",
+      "low": "Priorité basse"
+    },
+    "checks": "Audit technique",
+    "checksSummary": "{pass} OK · {warn} à améliorer · {fail} problèmes",
+    "fix": "Correction",
+    "categories": {
+      "access": "Accès des IA à votre site",
+      "structure": "Structure des pages",
+      "content": "Contenu",
+      "trust": "Confiance et données structurées"
+    },
+    "pagesRead": "Pages lues",
+    "words": "{n} mots",
+    "warnings": "Certaines étapes ont échoué, le reste du rapport est valable.",
+    "brainUsed": "Cerveau utilisé : {name}",
+    "disclaimer": "Ce rapport est une photo à un instant donné : les réponses des IA évoluent chaque jour.",
+    "nextPhase": "Bientôt : les requêtes cachées que ChatGPT et Gemini tapent vraiment, et si elles vous citent.",
+    "notFound": "Analyse introuvable.",
+    "delete": "Supprimer",
+    "newAnalysis": "Nouvelle analyse",
+    "eyebrow": "Rapport GEO",
+    "pagesCount": "{n} pages lues"
+  },
+  "history": {
+    "title": "Historique des analyses",
+    "empty": "Aucune analyse pour l'instant.",
+    "columns": {
+      "target": "Cible",
+      "date": "Date",
+      "status": "État",
+      "score": "Score"
+    },
+    "status": {
+      "pending": "En attente",
+      "running": "En cours",
+      "done": "Terminée",
+      "error": "Erreur"
+    },
+    "eyebrow": "Espace de travail"
+  },
+  "settings": {
+    "title": "Réglages",
+    "brain": "Cerveau IA",
+    "brainHint": "L'IA qui lit le site, comprend l'activité et rédige les conseils. Vous pouvez en changer à tout moment.",
+    "provider": "Fournisseur",
+    "providers": {
+      "lmstudio": "LM Studio (local, gratuit)",
+      "gemini": "Google Gemini (API)",
+      "openai": "OpenAI (API)",
+      "openrouter": "OpenRouter (API)",
+      "custom": "Autre API compatible OpenAI"
+    },
+    "model": "Modèle",
+    "refreshModels": "Actualiser la liste",
+    "baseUrl": "Adresse du serveur",
+    "keyMissing": "Clé API absente : saisissez-la dans « IA sondées » (Gemini) ou dans le fichier .env.",
+    "keyOk": "Clé API détectée.",
+    "test": "Tester la connexion",
+    "testOk": "Connexion OK en {ms} ms — réponse : {reply}",
+    "testFail": "Échec : {error}",
+    "save": "Enregistrer",
+    "saved": "Réglages enregistrés",
+    "probes": "IA sondées",
+    "probesHint": "Les IA interrogées par SEOfAI pour savoir ce qu'elles recherchent et qui elles citent.",
+    "probeChatgpt": "ChatGPT (ton compte, navigateur piloté)",
+    "probeGemini": "Gemini (API gratuite)",
+    "comingSoon": "Bientôt",
+    "noThink": "Réflexion réduite (plus rapide)",
+    "noThinkHint": "Pour les modèles qui « réfléchissent » avant de répondre (Qwen…) : réponses beaucoup plus rapides, qualité un peu moindre.",
+    "eyebrow": "Configuration",
+    "webKind": "web",
+    "login": "Se connecter",
+    "keyMissingShort": "Clé absente",
+    "geminiModel": "Modèle Gemini (API)",
+    "debug": "Mode diagnostic",
+    "debugHint": "Enregistre les échanges bruts de chaque IA dans .data/probe-logs, pour régler une IA qui ne renvoie pas ses recherches.",
+    "loginExplain": "« Se connecter » ouvre une fenêtre Chrome normale, dédiée à SEOfAI. Connectez-vous à l'IA comme d'habitude (avec e-mail et mot de passe si « Continuer avec Google » est refusé), puis fermez complètement cette fenêtre (Cmd+Q) : la session est gardée pour les analyses. Rien n'est partagé avec votre Chrome personnel.",
+    "aiNotes": {
+      "chatgpt": "Recherches et sources captées. Conversations temporaires : votre historique reste propre.",
+      "gemini": "API officielle avec Google Search : recherches et sources fournies par Google. Clé gratuite sur Google AI Studio.",
+      "perplexity": "Compte gratuit suffisant. À calibrer au premier essai.",
+      "claude": "Recherche web selon votre offre. À calibrer au premier essai.",
+      "gemini_web": "Version web de Gemini, avec votre compte Google. Expérimental.",
+      "copilot": "Compte Microsoft. Expérimental.",
+      "lechat": "Compte Mistral. Expérimental.",
+      "grok": "Compte X ou Grok. Expérimental.",
+      "meta": "Compte Meta. Expérimental : les recherches sont peut-être invisibles."
+    },
+    "recommended": "Recommandé",
+    "geminiKey": "Clé API Gemini",
+    "geminiKeyHelp": "Gratuite. Elle reste sur votre ordinateur et n'est jamais réaffichée.",
+    "saveKey": "Enregistrer la clé",
+    "clearKey": "Effacer la clé",
+    "keySaved": "Clé enregistrée",
+    "keyCleared": "Clé effacée",
+    "getGeminiKey": "Obtenir une clé gratuite sur Google AI Studio",
+    "geminiModelHelp": "gemini-2.5-flash conseillé : la recherche Google y est gratuite (avec un quota quotidien).",
+    "webTitle": "Navigateur piloté (ChatGPT, Perplexity…)",
+    "experimental": "Expérimental",
+    "webWarning": "Instable : ces sites affichent souvent des captchas ou demandent de se reconnecter. SEOfAI ne contourne jamais ces protections. À n'activer que pour essayer."
+  },
+  "checks": {
+    "robots_search_bots": {
+      "title": "Robots de recherche des IA autorisés",
+      "pass": "Aucun robot de recherche IA n'est bloqué par robots.txt.",
+      "fail": "robots.txt bloque : {list}. Ces IA ne peuvent pas lire votre site, donc ne peuvent pas vous citer.",
+      "fix": "Dans robots.txt, retirez les lignes « Disallow: / » qui visent ces robots (ou ajoutez « Allow: / » pour eux)."
+    },
+    "robots_training_bots": {
+      "title": "Robots d'entraînement des IA",
+      "pass": "Les robots d'entraînement ne sont pas bloqués.",
+      "warn": "Bloqués : {list}. C'est un choix possible, mais vos contenus n'alimenteront pas les futures versions de ces IA.",
+      "fix": "Si vous voulez que les IA connaissent votre marque à long terme, autorisez ces robots dans robots.txt."
+    },
+    "robots_found": {
+      "title": "Fichier robots.txt",
+      "pass": "robots.txt est présent.",
+      "warn": "Aucun robots.txt trouvé.",
+      "fix": "Créez un robots.txt à la racine du site qui autorise les robots et indique l'adresse du sitemap."
+    },
+    "noindex": {
+      "title": "Pages indexables",
+      "pass": "Aucune page lue n'interdit l'indexation.",
+      "fail": "{n} page(s) contiennent « noindex » : moteurs et IA sont priés de les ignorer.",
+      "fix": "Retirez la balise meta robots « noindex » des pages que vous voulez voir citées."
+    },
+    "js_rendering": {
+      "title": "Contenu lisible sans JavaScript",
+      "pass": "Le contenu est présent directement dans le HTML ({n} mots).",
+      "warn": "Peu de texte dans le HTML brut ({n} mots). Une partie du contenu est peut-être chargée en JavaScript.",
+      "fail": "Presque aucun texte dans le HTML brut ({n} mots) : le site est construit en JavaScript. La plupart des robots d'IA n'exécutent pas le JavaScript et voient une page vide.",
+      "fix": "Activez le rendu côté serveur (SSR) ou la génération statique, pour que le texte soit dans le HTML envoyé."
+    },
+    "https": {
+      "title": "HTTPS",
+      "pass": "Le site est servi en HTTPS.",
+      "fail": "Le site n'est pas en HTTPS.",
+      "fix": "Installez un certificat SSL (gratuit avec Let's Encrypt) et redirigez tout vers HTTPS."
+    },
+    "sitemap": {
+      "title": "Sitemap XML",
+      "pass": "Sitemap trouvé ({n} adresses).",
+      "warn": "Aucun sitemap trouvé.",
+      "fix": "Générez un sitemap.xml et indiquez-le dans robots.txt (ligne « Sitemap: »)."
+    },
+    "llms_txt": {
+      "title": "Fichier llms.txt",
+      "pass": "llms.txt est présent.",
+      "warn": "Pas de llms.txt. C'est un standard récent qui résume votre site pour les IA.",
+      "fix": "Créez /llms.txt : un résumé en markdown de votre activité et des liens vers vos pages clés."
+    },
+    "response_time": {
+      "title": "Temps de réponse",
+      "pass": "Réponse rapide ({n} ms).",
+      "warn": "Réponse un peu lente ({n} ms).",
+      "fail": "Réponse très lente ({n} ms) : les robots d'IA peuvent abandonner.",
+      "fix": "Activez le cache, compressez les pages, ou passez à un hébergement plus rapide."
+    },
+    "title": {
+      "title": "Titre de la page",
+      "pass": "Titre présent ({n} caractères).",
+      "warn": "Titre trop court ou trop long ({n} caractères, idéal 15 à 65).",
+      "fail": "Aucun titre (balise title).",
+      "fix": "Écrivez un titre clair : ce que vous faites + pour qui + où, en 15 à 65 caractères."
+    },
+    "meta_description": {
+      "title": "Meta description",
+      "pass": "Meta description présente ({n} caractères).",
+      "warn": "Meta description trop courte ou trop longue ({n} caractères, idéal 50 à 170).",
+      "fail": "Aucune meta description.",
+      "fix": "Ajoutez une description de 50 à 170 caractères qui résume l'offre comme une IA devrait la résumer."
+    },
+    "h1": {
+      "title": "Titre principal (H1)",
+      "pass": "Un seul H1, c'est parfait.",
+      "warn": "{n} titres H1 : un seul est recommandé.",
+      "fail": "Aucun titre H1.",
+      "fix": "Gardez un seul H1 par page, qui dit clairement de quoi parle la page."
+    },
+    "headings": {
+      "title": "Sous-titres (H2)",
+      "pass": "{n} sous-titres H2 : la page est bien découpée.",
+      "warn": "Un seul sous-titre H2.",
+      "fail": "Aucun sous-titre H2.",
+      "fix": "Découpez le contenu en sections avec des H2 explicites : les IA extraient des passages par section."
+    },
+    "content_depth": {
+      "title": "Quantité de contenu",
+      "pass": "En moyenne {n} mots par page.",
+      "warn": "Contenu assez léger ({n} mots par page en moyenne).",
+      "fail": "Très peu de contenu ({n} mots par page en moyenne).",
+      "fix": "Les IA citent les pages qui répondent en détail. Visez au moins 300 mots utiles par page importante."
+    },
+    "question_headings": {
+      "title": "Titres sous forme de questions",
+      "pass": "{n} titres formulés comme des questions.",
+      "warn": "Seulement {n} titre(s) formulé(s) comme une question.",
+      "fail": "Aucun titre formulé comme une question.",
+      "fix": "Reprenez les questions que vos clients posent aux IA comme titres, avec la réponse juste en dessous."
+    },
+    "faq": {
+      "title": "Section FAQ",
+      "pass": "Une FAQ (ou un contenu questions-réponses) a été trouvée.",
+      "fail": "Aucune FAQ trouvée.",
+      "fix": "Ajoutez une FAQ avec des réponses courtes et précises, balisée en schema.org FAQPage."
+    },
+    "schema_org": {
+      "title": "Données structurées (schema.org)",
+      "pass": "Données structurées trouvées : {list}.",
+      "fail": "Aucune donnée structurée JSON-LD.",
+      "fix": "Ajoutez du JSON-LD schema.org : Organization ou LocalBusiness, puis Product, Service, FAQPage selon les pages."
+    },
+    "schema_entity": {
+      "title": "Identité de l'entreprise balisée",
+      "pass": "Votre entreprise est décrite en données structurées.",
+      "fail": "Aucune fiche Organization, LocalBusiness ou équivalent.",
+      "fix": "Ajoutez un bloc JSON-LD Organization (ou LocalBusiness) : nom, logo, adresse, téléphone, réseaux sociaux (sameAs)."
+    },
+    "open_graph": {
+      "title": "Balises Open Graph",
+      "pass": "og:title et og:description sont présents.",
+      "warn": "Balises Open Graph absentes ou incomplètes.",
+      "fix": "Ajoutez og:title, og:description et og:image."
+    },
+    "images_alt": {
+      "title": "Texte alternatif des images",
+      "pass": "{n} % des images ont un texte alternatif.",
+      "warn": "Seulement {n} % des images ont un texte alternatif.",
+      "fail": "Seulement {n} % des images ont un texte alternatif.",
+      "na": "Aucune image trouvée.",
+      "fix": "Décrivez chaque image importante dans l'attribut alt."
+    },
+    "lang_attr": {
+      "title": "Langue déclarée",
+      "pass": "Langue déclarée : {lang}.",
+      "warn": "La langue de la page n'est pas déclarée.",
+      "fix": "Ajoutez l'attribut lang sur la balise html (ex. lang=\"fr\")."
+    },
+    "canonical": {
+      "title": "URL canonique",
+      "pass": "Une URL canonique est déclarée.",
+      "warn": "Pas d'URL canonique.",
+      "fix": "Ajoutez une balise link rel=\"canonical\" sur chaque page."
+    },
+    "about_contact": {
+      "title": "Pages À propos / Contact",
+      "pass": "Des liens vers À propos ou Contact ont été trouvés.",
+      "warn": "Pas de lien évident vers À propos ou Contact.",
+      "fix": "Les IA font plus confiance aux entreprises identifiables : ajoutez des pages À propos et Contact bien visibles."
+    },
+    "bot_protection": {
+      "title": "Accès des robots au site",
+      "pass": "Le site accepte les visites de robots.",
+      "fail": "Le site a refusé notre robot d'analyse (erreur HTTP {n}). Un pare-feu anti-robots bloque très probablement aussi les robots des IA (ChatGPT, Perplexity…) : ils ne peuvent pas lire vos pages, donc ne peuvent pas vous citer.",
+      "fix": "Dans votre pare-feu ou hébergeur (Cloudflare, Datadome…), autorisez les robots des IA vérifiés : OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot, Bingbot, Googlebot. Ensuite, relancez l'analyse."
+    },
+    "robots_ai_explicit": {
+      "title": "Règles explicites pour les robots d'IA",
+      "pass": "robots.txt nomme les robots d'IA : {list}.",
+      "warn": "robots.txt ne nomme aucun robot d'IA. C'est le cas de 76,8 % des grands sites : votre politique vis-à-vis des IA reste implicite.",
+      "fix": "Ajoutez dans robots.txt des groupes « User-agent » explicites pour OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot et GPTBot, avec « Allow: / »."
+    },
+    "nosnippet": {
+      "title": "Extraits autorisés (pas de nosnippet)",
+      "pass": "Aucune page n'interdit l'utilisation d'extraits.",
+      "fail": "{n} page(s) interdisent les extraits (nosnippet ou max-snippet:0) : les IA ne peuvent pas citer votre texte.",
+      "fix": "Retirez « nosnippet » et « max-snippet:0 » de la balise meta robots et de l'en-tête X-Robots-Tag des pages à faire citer."
+    },
+    "freshness": {
+      "title": "Fraîcheur du contenu",
+      "pass": "Des dates de publication ou de mise à jour sont lisibles par les machines.",
+      "warn": "Aucune date de mise à jour détectée. Les IA privilégient les contenus récents et datés.",
+      "fix": "Ajoutez dateModified dans le JSON-LD, une balise time, et des dates « lastmod » dans le sitemap. Mettez à jour vos pages clés régulièrement."
+    },
+    "author": {
+      "title": "Auteur identifié",
+      "pass": "Un auteur est indiqué.",
+      "warn": "Aucun auteur identifié. Les IA font davantage confiance à un contenu signé par une personne ou une organisation reconnue.",
+      "fix": "Indiquez l'auteur (meta author, schema.org Person) et créez une page auteur avec son expertise."
+    },
+    "outbound_citations": {
+      "title": "Sources citées",
+      "pass": "Le contenu cite {n} sites externes.",
+      "warn": "Le contenu cite peu de sources externes ({n}).",
+      "fix": "Appuyez vos affirmations sur des sources fiables (études, organismes officiels) avec des liens : les IA reprennent plus volontiers les contenus sourcés."
+    },
+    "same_as": {
+      "title": "Identité de la marque reliée (sameAs)",
+      "pass": "{n} profils officiels reliés dans les données structurées.",
+      "warn": "Un seul profil officiel relié.",
+      "fail": "Aucun lien sameAs : les IA relient mal votre site à votre marque sur le reste du web.",
+      "fix": "Dans le JSON-LD Organization, ajoutez sameAs vers vos profils officiels : LinkedIn, Wikipédia, Google Business, réseaux sociaux."
+    },
+    "facts_stats": {
+      "title": "Chiffres et faits concrets",
+      "pass": "{n} chiffres ou données concrètes trouvés.",
+      "warn": "Peu de chiffres concrets ({n}).",
+      "fail": "Presque aucun chiffre concret ({n}).",
+      "fix": "Publiez vos vrais chiffres : prix, délais, nombre de clients, années d'expérience, résultats. Les IA citent plus volontiers les contenus factuels."
+    },
+    "structured_content": {
+      "title": "Contenu structuré (listes, tableaux)",
+      "pass": "Listes ou tableaux présents ({n} éléments de liste, {t} tableau(x)).",
+      "warn": "Peu de listes et aucun tableau.",
+      "fail": "Ni listes ni tableaux.",
+      "fix": "Présentez offres, étapes, comparaisons et caractéristiques en listes ou en tableaux : les IA les extraient facilement."
+    }
+  },
+  "probe": {
+    "title": "Ce que les IA recherchent et citent",
+    "intro": "Ces questions vont être posées aux IA, comme le ferait un de vos clients. Modifiez-les, ajoutez les vôtres, et gardez une région précise : sans elle, les IA répondent de façon vague.",
+    "region": "Région des questions",
+    "regionHint": "Ville, zone ou pays",
+    "questions": "Questions posées aux IA",
+    "addQuestion": "Ajouter une question",
+    "ais": "IA à interroger",
+    "loginHint": "Les IA « web » utilisent vos propres comptes : connectez-vous une fois dans",
+    "needInput": "Ajoutez au moins une question et choisissez au moins une IA.",
+    "launch": "Lancer la recherche IA",
+    "relaunch": "Relancer",
+    "conversations": "conversations",
+    "edit": "Modifier les questions",
+    "running": "Interrogation des IA en cours…",
+    "matrix": "Résultats par question",
+    "question": "Question",
+    "citedShort": "cité",
+    "mentionedShort": "nommé",
+    "absentShort": "absent",
+    "kpi": {
+      "visibility": "Visibilité IA (cité ou nommé)",
+      "cited": "Réponses qui citent votre site",
+      "mentioned": "Réponses qui nomment votre marque",
+      "searches": "Recherches captées"
+    },
+    "searchedTitle": "Ce que les IA ont recherché",
+    "noSearch": "a répondu sans chercher sur le web",
+    "competitorsTitle": "Sites cités à votre place",
+    "noSources": "Aucune source relevée.",
+    "uncoveredTitle": "Recherches que votre site ne couvre pas",
+    "uncoveredHint": "Les IA ont cherché ces termes, mais votre site n'en parle pas (ou peu). Ce sont vos prochains contenus.",
+    "allCovered": "Votre site couvre toutes les recherches relevées.",
+    "missingWords": "mots absents :",
+    "perAi": "Par IA",
+    "searchesShort": "recherches",
+    "errors": {
+      "login_required": "connectez-vous à cette IA dans Réglages (bouton « Se connecter »)",
+      "gemini_key_missing": "Clé Gemini absente : ajoutez-la dans Réglages (gratuite sur Google AI Studio).",
+      "interrupted": "interrompu (le serveur a redémarré)",
+      "login_window_open": "la fenêtre de connexion est encore ouverte : fermez-la puis relancez",
+      "gemini_key_invalid": "Clé Gemini refusée par Google : vérifiez-la dans Réglages.",
+      "gemini_quota": "Quota gratuit Gemini atteint pour aujourd'hui : réessayez demain."
+    }
+  }
+}

@@ -1,0 +1,127 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/* ===== SEOfAI — thème « radar de signaux » ===== */
+
+@theme static {
+  --font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Couleur signature : menthe radar */
+  --color-radar-50: #ecfdf8;
+  --color-radar-100: #cffbee;
+  --color-radar-200: #a0f5de;
+  --color-radar-300: #62eac9;
+  --color-radar-400: #2bd9b0;
+  --color-radar-500: #0dbf98;
+  --color-radar-600: #039a7d;
+  --color-radar-700: #067b66;
+  --color-radar-800: #0a6153;
+  --color-radar-900: #0c5046;
+  --color-radar-950: #022e29;
+
+  /* Encre (fonds sombres légèrement bleutés) */
+  --color-ink-50: #f6f7f9;
+  --color-ink-100: #eceef2;
+  --color-ink-200: #d5d9e2;
+  --color-ink-300: #b0b8c8;
+  --color-ink-400: #8590a8;
+  --color-ink-500: #66718c;
+  --color-ink-600: #515a73;
+  --color-ink-700: #42495e;
+  --color-ink-800: #2a2f3d;
+  --color-ink-900: #161922;
+  --color-ink-950: #0a0c11;
+}
+
+:root {
+  --ui-radius: 0.5rem;
+  --ui-primary: var(--ui-color-primary-600);
+}
+
+.dark {
+  --ui-bg: #07090d;
+  --ui-bg-muted: #0c0f15;
+  --ui-bg-elevated: #10141c;
+  --ui-bg-accented: #161b25;
+  --ui-border: #1b2130;
+  --ui-border-muted: #141924;
+  --ui-border-accented: #262e40;
+  --ui-primary: var(--ui-color-primary-400);
+}
+
+html { font-feature-settings: "ss01", "cv11"; }
+body { -webkit-font-smoothing: antialiased; }
+
+/* Grille de fond façon écran de contrôle */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in oklab, var(--ui-border) 70%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--ui-border) 70%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%);
+}
+
+/* Halo de couleur signature */
+.glow {
+  background: radial-gradient(ellipse 50% 40% at 50% 0%, color-mix(in oklab, var(--ui-primary) 22%, transparent), transparent 70%);
+}
+
+/* Texte en dégradé pour les mots clés du titre */
+.text-signal {
+  background: linear-gradient(100deg, var(--ui-color-primary-300), var(--ui-color-primary-500) 50%, #7dd3fc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+:root:not(.dark) .text-signal {
+  background: linear-gradient(100deg, var(--ui-color-primary-600), var(--ui-color-primary-800) 60%, #0369a1);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* Cadre « panneau d'instrument » */
+.panel {
+  position: relative;
+  border: 1px solid var(--ui-border);
+  background: color-mix(in oklab, var(--ui-bg-elevated) 85%, transparent);
+  border-radius: calc(var(--ui-radius) * 2);
+  backdrop-filter: blur(8px);
+}
+.panel-corners::before,
+.panel-corners::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-color: var(--ui-primary);
+  opacity: .8;
+  pointer-events: none;
+}
+.panel-corners::before { top: -1px; left: -1px; border-top: 1px solid; border-left: 1px solid; border-top-left-radius: 4px; }
+.panel-corners::after { bottom: -1px; right: -1px; border-bottom: 1px solid; border-right: 1px solid; border-bottom-right-radius: 4px; }
+
+/* Étiquette technique (mono, majuscules) */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ui-text-muted);
+}
+
+/* Balayage radar */
+@keyframes radar-sweep { to { transform: rotate(360deg); } }
+.radar-sweep {
+  background: conic-gradient(from 0deg, transparent 0deg, color-mix(in oklab, var(--ui-primary) 45%, transparent) 40deg, transparent 70deg);
+  animation: radar-sweep 4s linear infinite;
+  border-radius: 9999px;
+}
+@keyframes blink { 50% { opacity: 0; } }
+.caret { animation: blink 1s steps(1) infinite; }
+@keyframes pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+.pulse-dot { animation: pulse-dot 1.6s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .radar-sweep, .caret, .pulse-dot { animation: none; }
+}

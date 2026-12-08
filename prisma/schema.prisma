@@ -1,0 +1,86 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+/// Une analyse SEOfAI (une entrée utilisateur -> un rapport)
+model Analysis {
+  id          String   @id @default(cuid())
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  /// "url" | "brand" | "text"
+  mode        String
+  url         String?
+  brandName   String?
+  description String?
+  inputText   String?
+  /// JSON : string[]
+  targetQueries String @default("[]")
+  /// JSON : string[]
+  competitors String  @default("[]")
+  location    String?
+  /// Langue de l'interface au moment de la création (langue du rapport)
+  locale      String  @default("fr")
+
+  /// "pending" | "running" | "done" | "error"
+  status      String  @default("pending")
+  /// JSON : étapes et leur état
+  progress    String  @default("[]")
+  error       String?
+
+  /// JSON : données lues sur le site
+  siteData    String?
+  /// JSON : résultats des règles techniques
+  checks      String?
+  /// JSON : profil de l'activité (cerveau)
+  profile     String?
+  /// JSON : conseils (cerveau)
+  advice      String?
+  /// JSON : messages d'avertissement non bloquants
+  warnings    String  @default("[]")
+  readinessScore Int?
+  brainLabel  String?
+
+  /// JSON : string[] — questions posées aux IA (modifiables)
+  prompts     String  @default("[]")
+  /// Région utilisée pour les questions (ville, pays…)
+  region      String?
+  /// "idle" | "running" | "done"
+  probeStatus String  @default("idle")
+  probeRuns   ProbeRun[]
+}
+
+/// Une question posée à une IA, et ce qu'elle a recherché / cité
+model ProbeRun {
+  id         String   @id @default(cuid())
+  createdAt  DateTime @default(now())
+  analysisId String
+  analysis   Analysis @relation(fields: [analysisId], references: [id], onDelete: Cascade)
+  prompt     String
+  /// "chatgpt" | "gemini"
+  ai         String
+  /// "pending" | "running" | "done" | "error"
+  status     String   @default("pending")
+  /// JSON : string[] — recherches effectuées par l'IA
+  queries    String   @default("[]")
+  /// JSON : { url, title, domain }[] — sources citées
+  sources    String   @default("[]")
+  answer     String?
+  cited      Boolean  @default(false)
+  mentioned  Boolean  @default(false)
+  error      String?
+  ms         Int?
+
+  @@index([analysisId])
+}
+
+/// Réglages clé/valeur (cerveau choisi, IA sondées…)
+model Setting {
+  key   String @id
+  value String
+}

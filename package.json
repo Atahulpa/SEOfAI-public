@@ -1,0 +1,30 @@
+{
+  "name": "seofai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare && prisma generate",
+    "db:push": "prisma db push",
+    "db:studio": "prisma studio",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.165",
+    "@nuxt/ui": "^4.13.1",
+    "@nuxtjs/i18n": "^10.8.0",
+    "@prisma/client": "^6.19.3",
+    "cheerio": "^1.2.0",
+    "nuxt": "^4.7.1",
+    "tailwindcss": "^4.3.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "prisma": "^6.19.3",
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.4.1"
+  }
+}

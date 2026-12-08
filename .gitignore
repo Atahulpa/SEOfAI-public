@@ -1,0 +1,12 @@
+node_modules
+.nuxt
+.output
+.data
+dist
+.env
+*.db
+*.db-journal
+.DS_Store
+Archive/
+.playwright-profile/
+.claude/settings.local.json
