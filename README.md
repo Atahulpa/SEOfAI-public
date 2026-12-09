@@ -1,27 +1,27 @@
 # SEOfAI
 
-**Audit GEO open source** : voyez votre site comme les assistants IA le voient, et sachez quoi corriger pour être cité.
+**Open-source GEO audit**: see your site the way AI assistants see it, and know what to fix to get cited.
 
-Vous utilisez **vos propres clés d'API** (ou un modèle local gratuit) : rien n'est envoyé à un serveur de SEOfAI, il n'y en a pas.
+You use **your own API keys** (or a free local model): nothing is sent to a SEOfAI server, because there isn't one.
 
-## Ce que fait l'outil
+## What the tool does
 
-- **Audit en 31 points** : accès des robots d'IA (robots.txt, llms.txt, contenu lisible sans JavaScript), structure, contenu, signaux de confiance, score sur 100.
-- **Cerveau IA au choix** pour lire le site et rédiger les conseils : LM Studio (local, gratuit), Gemini, OpenAI, OpenRouter ou toute API compatible OpenAI.
-- **Questions réalistes par région**, modifiables.
-- **Test sur Gemini** (avec votre clé) : les recherches Google que l'IA effectue pour répondre, les sources citées, et si votre site en fait partie.
-- **« SEO augmenté »** : les recherches de l'IA que votre site ne couvre pas encore, pour savoir sur quelles requêtes travailler.
-- Français et anglais, thème sombre et clair.
+- **31-point audit**: AI crawler access (robots.txt, llms.txt, content readable without JavaScript), structure, content, trust signals, score out of 100.
+- **Your choice of AI brain** to read the site and write the recommendations: LM Studio (local, free), Gemini, OpenAI, OpenRouter, or any OpenAI-compatible API.
+- **Realistic questions by region**, editable.
+- **Gemini test** (with your key): the Google searches the AI runs to answer, the sources it cites, and whether your site is among them.
+- **"Augmented SEO"**: the AI searches your site doesn't cover yet, so you know which queries to work on.
+- French and English, dark and light theme.
 
-## Limites (honnêtes)
+## Limitations (honest ones)
 
-- Les réponses d'une API ne sont pas identiques à celles de l'application grand public : ce sont des tendances, pas des mesures exactes.
-- Seul Gemini est branché pour les tests. D'autres IA peuvent être ajoutées dans `server/utils/probes.ts`.
-- Projet personnel, pas un service commercial.
+- API answers are not identical to those of the consumer app: they are trends, not exact measurements.
+- Only Gemini is wired up for tests. Other AIs can be added in `server/utils/probes.ts`.
+- Personal project, not a commercial service.
 
-## Lancer en local
+## Run locally
 
-Il faut **Node.js 24** ou plus récent.
+You need **Node.js 24** or newer.
 
 ```bash
 npm install
@@ -30,21 +30,21 @@ npm run db:push
 npm run dev
 ```
 
-Ouvrir http://localhost:3000, puis **Réglages** pour choisir le cerveau IA et coller votre clé Gemini (gratuite sur [Google AI Studio](https://aistudio.google.com/apikey) quand elle est disponible dans votre pays). Pour LM Studio, démarrez son serveur local (`lms server start`, port 1234).
+Open http://localhost:3000, then go to **Settings** to choose the AI brain and paste your Gemini key (free from [Google AI Studio](https://aistudio.google.com/apikey) where it is available in your country). For LM Studio, start its local server (`lms server start`, port 1234).
 
-Les clés saisies dans Réglages restent dans votre base locale et ne sont jamais réaffichées.
+Keys entered in Settings stay in your local database and are never displayed again.
 
-## Technique
+## Tech
 
 Nuxt 4, Nuxt UI (Tailwind v4), @nuxtjs/i18n, Prisma + SQLite, Zod, Cheerio.
 
 ```
-app/      pages, composants, thème
-server/   API, audit, cerveau IA, tests Gemini
-i18n/     textes français et anglais
-prisma/   schéma de la base
+app/      pages, components, theme
+server/   API, audit, AI brain, Gemini tests
+i18n/     French and English texts
+prisma/   database schema
 ```
 
-## Licence
+## License
 
-[GNU AGPL v3](LICENSE). Vous pouvez utiliser, modifier et partager ce code ; si vous le proposez comme service en ligne, vous devez publier vos modifications sous la même licence.
+[GNU AGPL v3](LICENSE). You may use, modify and share this code; if you offer it as an online service, you must publish your modifications under the same license.
